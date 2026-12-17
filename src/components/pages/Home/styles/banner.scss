@@ -1,0 +1,166 @@
+.home-page{
+    overflow: hidden;
+}
+.home-page .shared-trusted-by{
+    margin:0 0 max(30px, 5%);
+}
+.home-page .banner{
+    background:linear-gradient(90deg,rgba(49, 53, 145, 0.9), rgba(193, 115, 231, 0.9), rgba(158, 38, 102, 0.9)),  
+                url('../../../../assets/Home/banner.jpg');
+    background: -webkit-linear-gradient(90deg,rgba(49, 53, 145, 0.9), rgba(193, 115, 231, 0.9), rgba(158, 38, 102, 0.9)),  
+                url('../../../../assets/Home/banner.jpg');
+    background: -o-linear-gradient(90deg,rgba(49, 53, 145, 0.9), rgba(193, 115, 231, 0.9), rgba(158, 38, 102, 0.9)),  
+                url('../../../../assets/Home/banner.jpg');
+    background: -moz-linear-gradient(90deg,rgba(49, 53, 145, 0.9), rgba(193, 115, 231, 0.9), rgba(158, 38, 102, 0.9)),  
+                url('../../../../assets/Home/banner.jpg');
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-attachment: fixed !important;
+    background-position:center !important;
+    padding:11% 7.5% 25%;
+    position: relative;
+    text-align: center;
+    color:#fff;
+    .info{
+        width: 49%;
+        margin:0 auto;
+        position: relative;
+        z-index: 3;
+        @media(max-width:1450px){
+            width: 52%;
+        }
+        @media(max-width:1250px){
+            width: 57.5%;
+        }
+    }
+    h1{
+        font-size: max(25px, 2.35vw);
+        text-transform: uppercase;
+        line-height: 1.5;
+        position: relative;
+        background-image: linear-gradient(#fff, #fff);
+        background-size: auto auto !important;
+        background-clip: border-box !important;
+        background-size: 200% auto !important;
+        color: #fff;
+        background-clip: text !important;
+        -text-fill-color: transparent !important;
+        -webkit-background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        display: inline-block;
+        &:hover{
+            animation: textclip 2s linear 3;
+            -webkit-animation: textclip 2s linear 3;
+            background-image: linear-gradient(
+                -225deg,
+                var(--main-color) 0%,
+                var(--darker-color) 25%,
+                var(--shadow) 50%,
+                var(--dark-color) 75%,
+                var(--main-color) 100%
+            );
+        }
+    }
+    p{
+        font-size: max(15px, 0.95vw);
+        line-height: 1.7;
+        color:#ECECEC;
+        margin:max(17.5px, 1.5vw) 0;
+    }
+    .links{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .banner-img{
+        content: url('../../../../assets/Home/bg-img.png');
+        position: absolute;
+        left:-2%;
+        bottom:-1%;
+        min-width: 112%;
+        height: 40%;
+    }
+    .rocket{
+        position: absolute;
+        z-index: 2;
+        content: url('../../../../assets/Home/rocket.svg');
+        width: 12.5%;
+        bottom:31%;
+        left:23.5%;
+    }
+}
+@media(max-width:1100px){
+    .home-page .banner{
+        padding:135px 5% 100px;
+        margin-bottom: 35px;
+        background-attachment: unset !important;
+        .info{
+            width: 100%;
+        }
+        h1{
+            font-size: 20px;
+        }        
+        .banner-img{
+            max-height: 90px;
+            width: 115%;
+            min-width: 115%;
+            height:unset;
+        }
+        .rocket{
+           display: none;
+        }
+    }
+}
+
+@keyframes textclip {
+    to {
+      background-position: 200% center;
+    }
+}
+
+body.theme-blue .home-page .banner{
+    background:linear-gradient(90deg,rgba(64, 134, 181, 0.9), rgba(58, 123, 170, 0.9), rgba(6, 12, 86, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+    background: -webkit-linear-gradient(90deg,rgba(64, 134, 181, 0.9), rgba(58, 123, 170, 0.9), rgba(6, 12, 86, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+    background: -o-linear-gradient(90deg,rgba(64, 134, 181, 0.9), rgba(58, 123, 170, 0.9), rgba(6, 12, 86, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+    background: -moz-linear-gradient(90deg,rgba(64, 134, 181, 0.9), rgba(58, 123, 170, 0.9), rgba(6, 12, 86, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+}
+body.theme-green .home-page .banner{
+    background:linear-gradient(90deg,rgba(61, 126, 102, 0.9), rgba(106, 209, 161, 0.9), rgba(33, 101, 146, 0.9)),
+             url('../../../../assets/Home/banner.jpg');
+    background: -webkit-linear-gradient(90deg,rgba(61, 126, 102, 0.9), rgba(106, 209, 161, 0.9), rgba(33, 101, 146, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+    background: -o-linear-gradient(90deg,rgba(61, 126, 102, 0.9), rgba(106, 209, 161, 0.9), rgba(33, 101, 146, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+    background: -moz-linear-gradient(90deg,rgba(61, 126, 102, 0.9), rgba(106, 209, 161, 0.9), rgba(33, 101, 146, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+}
+body.theme-red .home-page .banner{
+    background:linear-gradient(90deg,rgba(177, 60, 60, 0.9), rgba(216, 119, 115, 0.9), rgba(106, 13, 29, 0.9)),
+            url('../../../../assets/Home/banner.jpg');
+    background: -webkit-linear-gradient(90deg,rgba(177, 60, 60, 0.9), rgba(216, 119, 115, 0.9), rgba(106, 13, 29, 0.9)),
+                 url('../../../../assets/Home/banner.jpg');
+    background: -o-linear-gradient(90deg,rgba(177, 60, 60, 0.9), rgba(216, 119, 115, 0.9), rgba(106, 13, 29, 0.9)),
+                url('../../../../assets/Home/banner.jpg');
+    background: -moz-linear-gradient(90deg,rgba(177, 60, 60, 0.9), rgba(216, 119, 115, 0.9), rgba(106, 13, 29, 0.9)),
+                url('../../../../assets/Home/banner.jpg');
+}
+body.dark-mode{
+    .home-page .banner .banner-img{
+        content: url('../../../../assets/Home/bg-pink.png');
+    }
+    &.theme-green .home-page .banner .banner-img{
+        content: url('../../../../assets/Home/bg-green.png');
+    } 
+    &.theme-red .home-page .banner .banner-img{
+        content: url('../../../../assets/Home/bg-red.png');
+    } 
+    &.theme-blue .home-page .banner .banner-img{
+        content: url('../../../../assets/Home/bg-blue.png');
+    } 
+}
